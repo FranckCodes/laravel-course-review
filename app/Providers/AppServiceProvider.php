@@ -20,6 +20,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // ici on définit la longueur par défaut des chaînes de caractères
     Schema::defaultStringLength(191);
         //
     }
